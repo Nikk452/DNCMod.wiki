@@ -31,7 +31,7 @@
   
  ## Communication 
   
- - Google Group: [HystrixOSS](https://discord.gg/PQZBdy7Ypy) 
+ - Discord Group: [Server](https://discord.gg/PQZBdy7Ypy) 
  - [GitHub Issues](https://github.com/Nikk452/DNCMod/issues) 
   
  ## What does it do? 
