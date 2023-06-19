@@ -21,11 +21,11 @@
   
  ## Introduction 
   
- Hystrix is a latency and fault tolerance library designed to isolate points of access to remote systems, services and 3rd party libraries, stop cascading failure and enable resilience in complex distributed systems where failure is inevitable. 
+ Dungeons and Crafting is a minecraft java edition mod for fabric that is designed to bring every possible aspect and mechanics of dungeons and dragons to minecraft. 
   
  ## Full Documentation 
   
- See the [Wiki](https://github.com/Netflix/Hystrix/wiki/) for full documentation, examples, operational details and other information. 
+ See the [Wiki](https://github.com/Nikk452/DNCMod/wiki/Home/) for full documentation, examples, operational details and other information. 
   
  See the [Javadoc](http://netflix.github.com/Hystrix/javadoc) for the API. 
   
@@ -33,7 +33,7 @@
   
  - Google Group: [HystrixOSS](http://groups.google.com/d/forum/hystrixoss) 
  - Twitter: [@HystrixOSS](http://twitter.com/HystrixOSS) 
- - [GitHub Issues](https://github.com/Netflix/Hystrix/issues) 
+ - [GitHub Issues](https://github.com/Nikk452/DNCMod/issues) 
   
  ## What does it do? 
   
