@@ -32,7 +32,7 @@
  ## Communication 
   
  - Google Group: [HystrixOSS](http://groups.google.com/d/forum/hystrixoss) 
- - Twitter: [@HystrixOSS](http://twitter.com/HystrixOSS) 
+ - Discord: [Invite] (https://discord.gg/PQZBdy7Ypy) 
  - [GitHub Issues](https://github.com/Nikk452/DNCMod/issues) 
   
  ## What does it do? 
