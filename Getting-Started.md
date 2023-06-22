@@ -1,4 +1,4 @@
-# Character Creation
+## Character Creation
 Once you log in a character creation menu gonna appear, following it would leas to creation of your character
 
 ### Character Name
@@ -18,7 +18,7 @@ This page is quite important, here you roll for random stats, each stat can get 
 ### Skill Selection
 Last page is about skills, you gonna need to choose wisely and accordingly to your class
 
-# Leveling Up
+## Leveling Up
 Once your character is ready, you are all set, it is time to increase your xp to lvl up.
 Currently you can get zp from various ways like killing mobs/players, mining, smelting etc.
 Once leveled up you roll for hp boost depending on your class
