@@ -1,4 +1,4 @@
-<img src="https://netflix.github.io/Hystrix/images/hystrix-logo-tagline-850.png"> 
+<img src="https://media.discordapp.net/attachments/303645021952016384/1121490127852687480/dnd_banner_top_1200x1200.jpg"> 
   
  # Dungeons and Crafting: D&D Themed Mod For Minecraft Java Edition
   
