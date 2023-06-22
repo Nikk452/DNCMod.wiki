@@ -2,9 +2,6 @@
   
  # Dungeons and Crafting: D&D Themed Mod For Minecraft Java Edition
   
-
-
- [![][license img]][license] 
   
  # D&C Status 
  D&C is currently in active development, and is currently in maintenance mode. 
@@ -51,9 +48,7 @@
   
   
   
- [release]:https://github.com/Nikk452/DNCMod/releases 
- [release img]:https://img.shields.io/github/release/netflix/hystrix.svg 
+ [release]:https://github.com/Nikk452/DNCMod/releases  
   
- [license]:LICENSE.txt 
- [license img]:https://img.shields.io/badge/License-Apache%202-blue.svg 
+ [license]:LICENSE.txt  
  
