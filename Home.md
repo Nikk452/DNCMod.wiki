@@ -52,39 +52,6 @@
   
  Parallel execution. Concurrency aware request caching. Automated batching through request collapsing. 
   
- ## Hello World! 
-  
- Code to be isolated is wrapped inside the run() method of a HystrixCommand similar to the following: 
-  
- ```java 
- public class CommandHelloWorld extends HystrixCommand<String> { 
-  
-     private final String name; 
-  
-     public CommandHelloWorld(String name) { 
-         super(HystrixCommandGroupKey.Factory.asKey("ExampleGroup")); 
-         this.name = name; 
-     } 
-  
-     @Override 
-     protected String run() { 
-         return "Hello " + name + "!"; 
-     } 
- } 
- ``` 
-  
- This command could be used like this: 
-  
- ```java 
- String s = new CommandHelloWorld("Bob").execute(); 
- Future<String> s = new CommandHelloWorld("Bob").queue(); 
- Observable<String> s = new CommandHelloWorld("Bob").observe(); 
- ``` 
-  
- More examples and information can be found in the [How To Use](https://github.com/Netflix/Hystrix/wiki/How-To-Use) section. 
-  
- Example source code can be found in the [hystrix-examples](https://github.com/Netflix/Hystrix/tree/master/hystrix-examples/src/main/java/com/netflix/hystrix/examples) module. 
-  
  ## Binaries 
   
  Binaries and dependency information for Maven, Ivy, Gradle and others can be found at [http://search.maven.org](http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22com.netflix.hystrix%22%20AND%20a%3A%22hystrix-core%22). 
@@ -192,7 +159,7 @@
   
  ## Bugs and Feedback 
   
- For bugs, questions and discussions please use the [GitHub Issues](https://github.com/Netflix/Hystrix/issues). 
+ For bugs, questions and discussions please use the [GitHub Issues](https://github.com/Nikk452/DNCMod/issues). 
   
   
  ## LICENSE 
@@ -214,9 +181,9 @@
  [maven]:http://search.maven.org/#search|gav|1|g:"com.netflix.hystrix"%20AND%20a:"hystrix-core" 
  [maven img]:https://maven-badges.herokuapp.com/maven-central/com.netflix.hystrix/hystrix-core/badge.svg 
   
- [release]:https://github.com/netflix/hystrix/releases 
+ [release]:https://github.com/Nikk452/DNCMod/releases 
  [release img]:https://img.shields.io/github/release/netflix/hystrix.svg 
   
- [license]:LICENSE-2.0.txt 
+ [license]:LICENSE.txt 
  [license img]:https://img.shields.io/badge/License-Apache%202-blue.svg 
  
