@@ -24,11 +24,6 @@
  - [GitHub Issues](https://github.com/Nikk452/DNCMod/issues) 
   
   
- ## Dashboard 
-  
- The hystrix-dashboard component of this project has been deprecated and moved to [Netflix-Skunkworks/hystrix-dashboard](https://github.com/Netflix-Skunkworks/hystrix-dashboard). Please see the README there for more details including important security considerations. 
-  
-  
  ## Bugs and Feedback 
   
  For bugs, questions and discussions please use the [GitHub Issues](https://github.com/Nikk452/DNCMod/issues). 
