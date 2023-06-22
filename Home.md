@@ -2,9 +2,8 @@
   
  # Dungeons and Crafting: D&D Themed Mod For Minecraft Java Edition
   
- [![NetflixOSS Lifecycle](https://img.shields.io/osslifecycle/Netflix/hystrix.svg)]() 
- [![][travis img]][travis] 
- [![][maven img]][maven] 
+
+
  [![][license img]][license] 
   
  # D&C Status 
@@ -51,11 +50,6 @@
  The most restrictive creative commons license. This only allows people to download and share your work for no commercial gain and for no other purposes. You must give credit to the original author of the work, state their name and the title of the original work
   
   
- [travis]:https://travis-ci.org/Netflix/Hystrix 
- [travis img]:https://travis-ci.org/Netflix/Hystrix.svg?branch=master 
-  
- [maven]:http://search.maven.org/#search|gav|1|g:"com.netflix.hystrix"%20AND%20a:"hystrix-core" 
- [maven img]:https://maven-badges.herokuapp.com/maven-central/com.netflix.hystrix/hystrix-core/badge.svg 
   
  [release]:https://github.com/Nikk452/DNCMod/releases 
  [release img]:https://img.shields.io/github/release/netflix/hystrix.svg 
