@@ -6,7 +6,7 @@
  # D&C Status 
  D&C is currently in active development, and is currently in maintenance mode. 
   
- D&C (at version 1.3.6) is stable enough to meet the needs of Minecraft servers for our existing features. Meanwhile, our focus has shifted towards more adaptive implementations.
+ D&C (at version 1.4.3) is stable enough to meet the needs of Minecraft servers for our existing features. Meanwhile, our focus has shifted towards more adaptive implementations.
   
  Currently we are still in development of the mod, trying to achieve more similarity to our favorite role playing game, with all the mechanics and features. As to what those features are you can check those by checking the other pages of the wiki.
   
