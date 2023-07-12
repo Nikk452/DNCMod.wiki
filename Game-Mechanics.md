@@ -35,7 +35,7 @@ On lvl up your ho and mana are restores plus you roll for additional hp. The rol
 ## Death
 
 Players are divided to mortals and celestials, by default every player is celestial, upon death the following happens:
-## Mortal
+### Mortal
 If you die as mortal you would loose your character and have to start over however people can revive you with magic.
-## Celestial
+### Celestial
 when dying you can resurrect yourself at the cost of one level, if you die at level zero, no one can revive you so you start over
