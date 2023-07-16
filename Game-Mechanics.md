@@ -43,7 +43,7 @@ The weight system is initializing weight values based on the crafting recipes of
 
 When killing mobs you gain xp equaled to half their max hp, when killing players you gain half their total xp(including levels)
 Mining ores gives small xp as well as smelting items and destroying grown crops.
-On lvl up your ho and mana are restores plus you roll for additional hp. The roll depends on your class, Some classes would also give extra speed boost.
+On lvl up your hp and mana are restored plus you roll for additional hp. The roll depends on your class, Some classes would also give extra speed boost.
 
 # Death
 
