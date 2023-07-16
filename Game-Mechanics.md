@@ -29,6 +29,9 @@ Proficient Saving Throw (P): | Strength
 </div>
 
 # Mining
+
+Mining is different from vanilla, each second you mine a roll is thrown to determine your progress, your str stat and mining skill proficiency can contribute to the mining progress
+
 # Combat
 
 When attacking another living object you do an attack vs AC check to determine if attack hit, if AC is lower then you deal damage based on weapon and your dex or str stats mod depends on which is higher.
@@ -42,6 +45,7 @@ AC: 10 + (dex)modifier + armor
 AC > Attack -> Damage x0
 AC < Attack -> Damage
 AC x2 < Attack -> Damage * crit
+Crit = 2
 ```
 # Skills
 # Health
