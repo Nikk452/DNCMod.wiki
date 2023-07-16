@@ -1,4 +1,4 @@
-# Fighter:
+# Fighter
 <div align="left" dir="ltr" style="margin-left:0.0pt;" id="docs-internal-guid-16dfd195-7fff-c70d-7809-8e7fa8b482a0">
 
 Hit point dice: | 1d10 per level
