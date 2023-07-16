@@ -52,3 +52,6 @@ Players are divided to mortals and celestials, by default every player is celest
 If you die as mortal you would loose your character and have to start over however people can revive you with magic.
 ### Celestial
 when dying you can resurrect yourself at the cost of one level, if you die at level zero, no one can revive you so you start over
+
+# XP Sharing
+When any living being dies they drop all their xp, half that xp goes to mother nature, other half is distributed among all living beings in range of 5 chunks. In addition every mob other than player gets 1 xp per 60 min, players get 1 per 6 min
