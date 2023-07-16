@@ -30,6 +30,19 @@ Proficient Saving Throw (P): | Strength
 
 # Mining
 # Combat
+
+When attacking another living object you do an attack vs AC check to determine if attack hit, if AC is lower then you deal damage based on weapon and your dex or str stats mod depends on which is higher.
+Full formulas:
+```Attack: 1d20 + (atk||dex)modifier + proficiency
+Damage: 1d(weapon max damage) + (atk||dex)modifier
+AC: 10 + (dex)modifier + armor
+
+1d20 = 1 -> critical miss
+1d20 = 20 -> 
+AC > Attack -> Damage x0
+AC < Attack -> Damage
+AC x2 < Attack -> Damage * crit
+```
 # Skills
 # Health
 Player has 4 hp by default and gets additional hp based on con modifier and level up boost. Some races like dwarfs get double the amount from con.
