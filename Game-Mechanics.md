@@ -36,7 +36,8 @@ Mining is different from vanilla, each second you mine a roll is thrown to deter
 
 When attacking another living object you do an attack vs AC check to determine if attack hit, if AC is lower then you deal damage based on weapon and your dex or str stats mod depends on which is higher.
 Full formulas:
-```Attack: 1d20 + (atk||dex)modifier + proficiency
+```
+Attack: 1d20 + (atk||dex)modifier + proficiency
 Damage: 1d(weapon max damage) + (atk||dex)modifier
 AC: 10 + (dex)modifier + armor
 
