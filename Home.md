@@ -1,4 +1,4 @@
-<img src="https://media.discordapp.net/attachments/303645021952016384/1121490127852687480/dnd_banner_top_1200x1200.jpg"> 
+<img src="https://media.discordapp.net/attachments/1010549109414957067/1119297788451225610/image.png"> 
   
  # Dungeons and Crafting: D&D Themed Mod For Minecraft Java Edition
   
