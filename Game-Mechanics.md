@@ -5,7 +5,7 @@ Strength would increase the carry capacity of items and mining speed and capabil
 ### CON
 Constitution increases your health and Stamina
 ### DEX
-Dexterity would increase your movement speed and is used to calculate melee damage like STR
+Dexterity would increase your AC and is used to calculate melee damage like STR
 ### INT
 Intelligence increases your mana pool
 ### CHA
