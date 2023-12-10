@@ -3,7 +3,7 @@
 ### STR
 Strength would increase the carry capacity of items and mining speed and capability, it is also used to calculate the extra damage you do with your weapon
 ### CON
-Constitution increases your health and Stamina
+Constitution increases your health based on the con modifier
 ### DEX
 Dexterity would increase your AC and is used to calculate melee damage like STR
 ### INT
@@ -36,8 +36,8 @@ Crit = 2
 Player has 4 hp by default and gets additional hp based on con modifier and level up boost. Some races like dwarfs get double the amount from con.
 
 # Weight
-Each player has a carry capacity that is equal STRx15 (in pounds), once 50% of the capacity reached, debuffs are applied according.
-The weight system is initializing weight values based on the crafting recipes of items, the value is I grams by default and showing in kg, you can change it to show in lb from your client config.
+Each player has a carry capacity that is equal STRx15 (in pounds), once 50% of the capacity reached, debuffs are applied accordingly.
+The weight system is initializing weight values based on the crafting recipes of items, the value is in grams by default and showing in kg, you can change it to show in lb from your client config.
 
 # Leveling
 
